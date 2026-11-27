@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 La pantalla de ajustes muestra un vídeo de ejemplo de la flexión, para cada lado, con el esqueleto detectado encima. Los vídeos ocupan unos 50 MB cada uno, así que no están incluidos en el repositorio.
 
-Si los quieres, descárgalos de <!-- TODO: enlace de descarga --> y colócalos así:
+Si los quieres, descárgalos de (https://drive.google.com/file/d/1QM1vYZ4xC1b7CGRp8cSCseyz3MZCmEtX/view?usp=sharing) y colócalos así:
 
 ```
 videos/
