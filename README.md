@@ -23,6 +23,17 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### Python 3.11
+
+Las librerias pueden dar problemas con las versiones más recientes de Python, puedes descargar las versiones compatibles manualmente (si existen). Para usar el requirements.txt
+puedes instalar Python 3.11 con `py`:
+
+```bash
+py install 3.11
+
+py -3.11 -m venv .venv
+```
+
 ### Vídeos de ejemplo (opcionales)
 
 La pantalla de ajustes muestra un vídeo de ejemplo de la flexión, para cada lado, con el esqueleto detectado encima. Los vídeos ocupan unos 50 MB cada uno, así que no están incluidos en el repositorio.
